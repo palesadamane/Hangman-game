@@ -1,0 +1,13 @@
+words = ( "apple", "apricot", "avocado", "banana", "blackberry", "blueberry", "boysenberry",
+          "breadfruit", "cantaloupe", "cherimoya", "cherry", "clementine", "coconut", "cranberry",
+         "currant", "date", "dragonfruit", "durian", "elderberry", "feijoa", "fig", "gooseberry", 
+         "grape", "grapefruit", "guava", "honeydew", "jackfruit", "jambul", "jujube", "kiwi", 
+         "kumquat", "lemon", "lime", "longan", "loquat", "lychee", "mango", "melon", "mulberry", 
+         "nectarine", "olive", "orange", "papaya", "passionfruit", "peach", "pear", "persimmon", 
+         "pineapple", "plum", "pomegranate", "quince", "raisin", "raspberry", "redcurrant", 
+         "soursop", "starfruit", "strawberry", "tamarind", "tangerine", "ugli", "watermelon", 
+         "yuzu", "ackee", "bilberry", "blackcurrant", "canistel", "cloudberry", "damson", 
+         "grumichama", "huckleberry", "loganberry", "marionberry", "nance", "osage", "pawpaw", 
+         "physalis", "plantain", "pomelo", "santol", "serviceberry", "sloe", "salak", "tangelo", 
+         "tomato", "wineberry", "youngberry", "ziziphus", "custardapple", "kiwano", "jabuticaba", 
+         "pummelo", "pineberry", "ugni", "surinam", "tamarillo", "jocote", "illawarra" )
